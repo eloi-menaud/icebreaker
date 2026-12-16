@@ -5,12 +5,11 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Yermak</title>
+  <title>icebreaker</title>
   <link rel="stylesheet" href="style.css">
   <script src="js-yaml.min.js"></script>
   
   <script type="text/javascript">
-  var doc = jsyaml.load('greeting: hello\nname: world');
   fetch("data.yaml")
     .then((res) => res.text())
     .then((text) => {
